@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta vi>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Posts Test Task</title>
+
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+  <link rel="stylesheet" href="./style/main_style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <div class="profile">
+        <div class="logo">
+          <a href="#"><img src="./images/logo.svg" alt="Logo"></a>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div>
+          <div class="heading">
+            <h1>monblanproject</h1>
+            <a href="#"> Start on 17-02-2016 </a>
+          </div>
+          <p><span>870</span> posts · <span>11,787</span> followers · <span>112</span> following</p>
+        </div>
+        <div class="date-filter">
+          <span>Date</span>
+
+          <div class="date-input">
+            <input id="dateFrom" type="text" placeholder="from">
+            <button class="clear" data-clear="from"></button>
+            <img class="calendar" src="./icons/calendar_month_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
+          </div>
+
+          <div class="date-input">
+            <input id="dateTo" type="text" placeholder="to">
+            <button class="clear" data-clear="to"></button>
+            <img class="calendar" src="./icons/calendar_month_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="button-container">
+      <div class="view-switch" role="group" aria-label="Переключение вида">
+        <button type="button" class="is-active tile" data-view="list" aria-pressed="true">
+
+        </button>
+        <button type="button" class="list" data-view="grid" aria-pressed="false">
+
+        </button>
+      </div>
+    </div>
+
+    <img src="./images/Vector 1.png" class="vector1" alt="#">
+    <img src="./images/Vector 2.png" class="vector2" alt="#">
+    <div class="posts posts--list" id="posts">
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p1.jpg" alt="Post Image">
+        </div>
+       
+          <div class="post__main">
+            <div>Today</div>
+            <div class="icons-post">
+              <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+              <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+            </div>
+          </div>
+          <div class="post__extra">
+            <div>9-08-2016</div>
+            <div class="icons-post">
+              <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+              <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+            </div>
+          </div>
+          <div class="post__type">
+            Image upload<br><small>11-04-2016</small>
+          </div>
+      
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p2.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p3.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p4.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p5.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p6.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p7.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p8.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p9.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p1.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p2.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p3.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p4.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p5.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p6.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p7.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p8.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+
+      <article class="post" data-date="2016-08-01">
+        <div class="post__image">
+          <img src="./images/p9.jpg" alt="Post Image">
+        </div>
+        <div class="post__main">
+          <div>Today</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">128</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">31</div>
+          </div>
+        </div>
+        <div class="post__extra">
+          <div>9-08-2016</div>
+          <div class="icons-post">
+            <div class="like"> <img src="./icons/-favorite_90527.svg" alt="#">67</div>
+            <div class="comments"><img src="./icons/comment_icon_135745.svg" alt="#">22</div>
+          </div>
+        </div>
+        <div class="post__type">
+          Image upload<br><small>11-04-2016</small>
+        </div>
+      </article>
+
+    </div>
+
+    <button class="load-more" id="loadMore">LOAD MORE</button>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="./js/main_script.js"></script>
+</body>
+
+</html>
